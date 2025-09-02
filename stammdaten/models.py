@@ -11,7 +11,7 @@ class Ausbilder(models.Model):
     color = models.CharField(("Farbe"), max_length=20, null=True, blank=True)
     fg_color = models.CharField(("Schriftfarbe"), max_length=50, default="black", null=True, blank=True)
     beschreibung = models.TextField("Beschreibung", null=True, blank=True)
-    activ = models.BooleanField(("Aktiv"), default=True)
+    aktiv = models.BooleanField(("Aktiv"), default=True)
 
     class Meta:
         verbose_name = ("Ausbilder")
@@ -80,7 +80,6 @@ class Team(models.Model):
     comment = models.TextField(("Beschreibung"), null=True, blank=True)
     members = models.ManyToManyField(Ausbilder, verbose_name=("Ausbilder"), blank=True)
     groups = models.ManyToManyField(Gruppe, verbose_name=("Gruppen"), blank=True)
-    activ = models.BooleanField(("Aktiv"), default=True)
     teamleiter = models.ForeignKey(Ausbilder, verbose_name="Teamleiter", on_delete=models.CASCADE, null=True, blank=True, related_name="Teamleiter")
     aktiv = models.BooleanField(("aktiv"), default=True)
 

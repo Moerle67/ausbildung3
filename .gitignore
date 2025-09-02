@@ -1,0 +1,8 @@
+ausbildung3/__init__.py
+ausbildung3/__pycache__/
+dienstplan/__pycache__/
+db.sqlite3
+dienstplan/migrations/
+stammdaten/__pycache__/
+stammdaten/migrations/__pycache__/
+
